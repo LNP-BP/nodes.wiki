@@ -43,12 +43,12 @@ Node       | Bus name | Type | Default socket | TCP port | Purpose
 LNP Node   | MSG      | ESB  | ~/.lnp/msg     |          | Messages from and to LN handled through `peerd` to other services
 LNP Node   | CTL      | ESB  | ~/.lnp/ctl     |          | Control messages from managing daemon (`lnpd`) to other LNP Node serivces
 LNP Node   | CHNL     | ESB  | ~/.lnp/chnl    |          | Messages between `channeld` service and channel extension services
-LNP Node   | API      | ESB  | ~/.lnp/api     |          | API for clients connecting the node
+LNP Node   | API      | ESB  | ~/.lnp/api     | 62962    | API for clients connecting the node
 RGB Node   | CTL      | ESB  | ~/.rgb/ctl     |          | Control messages from managing daemon `rgbd` to `containerd`
-RGB Node   | API      | ESB  | ~/.rgb/api     |          | API for clients connecting the node
+RGB Node   | API      | ESB  | ~/.rgb/api     | 63963    | API for clients connecting the node
 BP Node    | BLOCKS   | ESB  | ~/.bp/blocks   |          | Notifications about new mined blocks to subscriber services
-BP Node    | API      | ESB  | ~/.bp/api      |          | API for clients connecting the node
+BP Node    | API      | ESB  | ~/.bp/api      | 61961    | API for clients connecting the node
 BP Node    | SIGN     | ESB  | ~/.bp/sign     |          | Signer service
-Storm Node | STORE    | RPC  | ~/.storm/store |          | Storage RPC API for all services requiring persistence
+Storm Node | STORE    | RPC  | ~/.storm/store | 60960    | Storage RPC API for all services requiring persistence
 Storm Node | STORM    | ESB  | ~/.storm/storm |          | Messages for Storm applications run as extension services
-Storm Node | API      | ESB  | ~/.storm/api   |          | API for clients connecting the node
+Storm Node | API      | ESB  | ~/.storm/api   | 64964    | API for clients connecting the node
