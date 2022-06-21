@@ -38,17 +38,17 @@ The library provides two main formats for RPC sessions:
 1. Client/server RPC (or simply "RPC session"), where client sends requests and awaits until the server replies before sending next request;
 2. ESB RPC (or simply "ESB session"), where microservices can asynchoneusly send each other messages without waiting for the response.
 
-Node       | Bus name | Type | Default socket | TCP port | Purpose
----------- | -------- | ---- | -------------- | -------- | -------
-LNP Node   | MSG      | ESB  | ~/.lnp/msg     |          | Messages from and to LN handled through `peerd` to other services
-LNP Node   | CTL      | ESB  | ~/.lnp/ctl     |          | Control messages from managing daemon (`lnpd`) to other LNP Node serivces
-LNP Node   | CHNL     | ESB  | ~/.lnp/chnl    |          | Messages between `channeld` service and channel extension services
-LNP Node   | API      | ESB  | ~/.lnp/api     | 62962    | API for clients connecting the node
-RGB Node   | CTL      | ESB  | ~/.rgb/ctl     |          | Control messages from managing daemon `rgbd` to `containerd`
-RGB Node   | API      | ESB  | ~/.rgb/api     | 63963    | API for clients connecting the node
-BP Node    | BLOCKS   | ESB  | ~/.bp/blocks   |          | Notifications about new mined blocks to subscriber services
-BP Node    | API      | ESB  | ~/.bp/api      | 61961    | API for clients connecting the node
-BP Node    | SIGN     | ESB  | ~/.bp/sign     |          | Signer service
-Storm Node | STORE    | RPC  | ~/.storm/store | 60960    | Storage RPC API for all services requiring persistence
-Storm Node | STORM    | ESB  | ~/.storm/storm |          | Messages for Storm applications run as extension services
-Storm Node | API      | ESB  | ~/.storm/api   | 64964    | API for clients connecting the node
+Node       | Bus name | Type | Default socket | TCP port | Cmd flag | Purpose
+---------- | -------- | ---- | -------------- | -------- | -------- | -------
+LNP Node   | MSG      | ESB  | ~/.lnp/msg     |          | -M       | Messages from and to LN handled through `peerd` to other services
+LNP Node   | CTL      | ESB  | ~/.lnp/ctl     |          | -X       | Control messages from managing daemon (`lnpd`) to other LNP Node serivces
+LNP Node   | CHNL     | ESB  | ~/.lnp/chnl    |          | -C       | Messages between `channeld` service and channel extension services
+LNP Node   | API      | ESB  | ~/.lnp/api     | 62962    | -R       | API for clients connecting the node
+RGB Node   | CTL      | ESB  | ~/.rgb/ctl     |          | -X       | Control messages from managing daemon `rgbd` to `containerd`
+RGB Node   | API      | ESB  | ~/.rgb/api     | 63963    | -R       | API for clients connecting the node
+BP Node    | BLOCKS   | ESB  | ~/.bp/blocks   |          | -N       | Notifications about new mined blocks to subscriber services
+BP Node    | API      | ESB  | ~/.bp/api      | 61961    | -R       | API for clients connecting the node
+BP Node    | SIGN     | ESB  | ~/.bp/sign     |          | -K       | Signer service
+Storm Node | STORE    | RPC  | ~/.storm/store | 60960    | -S       | Storage RPC API for all services requiring persistence
+Storm Node | STORM    | ESB  | ~/.storm/storm |          | -E       | Messages for Storm applications run as extension services
+Storm Node | API      | ESB  | ~/.storm/api   | 64964    | -R       | API for clients connecting the node
