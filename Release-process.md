@@ -53,7 +53,7 @@ Order of repo/crate compillation for a new LNP/BP release (as of v0.9):
 ## Wallet & networking layer
 
 1. rgb-std
-2. rust-rgb20 -- will be deprecated since v0.10
+2. rust-rgb20 -- will be deprecated since v0.10/home/orlovsky/repos/storm-stored
     - rgb20
 3. lightning_encoding
     - lightning_encoding_derive
@@ -72,20 +72,21 @@ Order of repo/crate compillation for a new LNP/BP release (as of v0.9):
 ## Nodes
 
 1. microservices -- will be replaced in v0.10/v0.11
+2. lnp-node
+    - lnp_rpc
+    - lnp_node
+    - lnp-cli
 3. storm-stored
     - store_rpc
     - store_daemon
     - store-cli
 4. storm-node
     - storm_rpc
+    - storm_ext
     - storm_node
     - storm-cli
-5. lnp-node
-    - lnp_rpc
-    - lnp_node
-    - lnp-cli
-6. rgb-node
+5. rgb-node
     - rgb_rpc
     - rgb_node
     - rgb-cli
-7. lnpbp-nodes
+6. lnpbp-nodes
