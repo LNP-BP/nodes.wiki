@@ -58,19 +58,19 @@ Order of repo/crate compillation for a new LNP/BP release (as of v0.9):
 3. lightning_encoding
     - lightning_encoding_derive
     - lightning_encoding
-4. invoices
-    - lnpbp_invoices
+4. internet2 -- will be replaced in v0.10/v0.11
+    - inet2_addr -- optional
+    - internet2
 5. lnp-core
     - lnp2p
     - lnp-core
 6. storm-core
+7. invoices
+    - lnpbp_invoices
 
 ## Nodes
 
-1. internet2 -- will be replaced in v0.10/v0.11
-    - inet2_addr -- optional
-    - internet2
-2. microservices -- will be replaced in v0.10/v0.11
+1. microservices -- will be replaced in v0.10/v0.11
 3. storm-stored
     - store_rpc
     - store_daemon
