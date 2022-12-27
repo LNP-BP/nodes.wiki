@@ -30,3 +30,8 @@ This defines what each repo and crate must have as a part of their files.
 7. Sponsors: in `.githum/FUNDING.yml`
    - author(s)
    - organization(s)
+8. Docs: add
+
+       [package.metadata.docs.rs]
+       all-features = true
+       rustc-args = ["--cfg", "docsrs"]
