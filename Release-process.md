@@ -60,6 +60,7 @@ Order of repo/crate compillation for a new LNP/BP release (as of v0.9):
     - lightning_encoding
 4. internet2 -- will be replaced in v0.10/v0.11
     - inet2_addr -- optional
+    - inet2_derive -- optional
     - internet2
 5. lnp-core
     - lnp2p
