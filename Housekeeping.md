@@ -35,3 +35,8 @@ This defines what each repo and crate must have as a part of their files.
        [package.metadata.docs.rs]
        all-features = true
        rustc-args = ["--cfg", "docsrs"]
+
+9. Security
+   - Enable Security reporting
+   - Add SECURITY.md
+   - 
