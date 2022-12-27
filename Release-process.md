@@ -52,16 +52,18 @@ Order of repo/crate compillation for a new LNP/BP release (as of v0.9):
 
 ## Wallet & networking layer
 
-1. lightning_encoding
+1. rgb-std
+2. rust-rgb20 -- will be deprecated since v0.10
+    - rgb20
+3. lightning_encoding
     - lightning_encoding_derive
     - lightning_encoding
-2. invoices
+4. invoices
     - lnpbp_invoices
-3. lnp-core
+5. lnp-core
     - lnp2p
     - lnp-core
-4. rgb-std
-5. storm-core
+6. storm-core
 
 ## Nodes
 
