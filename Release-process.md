@@ -80,12 +80,12 @@ Order of repo/crate compillation for a new LNP/BP release (as of v0.9):
     - storm_rpc
     - storm_node
     - storm-cli
-5. rgb-node
-    - rgb_rpc
-    - rgb_node
-    - rgb-cli
-6. lnp-node
+5. lnp-node
     - lnp_rpc
     - lnp_node
     - lnp-cli
+6. rgb-node
+    - rgb_rpc
+    - rgb_node
+    - rgb-cli
 7. lnpbp-nodes
