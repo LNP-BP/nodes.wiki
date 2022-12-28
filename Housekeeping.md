@@ -31,16 +31,16 @@ This defines what each repo and crate must have as a part of their files.
    - author(s)
    - organization(s)
 8. Docs: 
-   - add
+    - add
 
-       [package.metadata.docs.rs]
-       all-features = true
-       rustc-args = ["--cfg", "docsrs"]
+          [package.metadata.docs.rs]
+          all-features = true
+          rustc-args = ["--cfg", "docsrs"]
 
-   - add feature gates with docsrs
+    - add feature gates with docsrs
 9. Security
-   - Enable Security reporting
-   - Add SECURITY.md
+    - Enable Security reporting
+    - Add SECURITY.md
 10. Test coverage
-   - Ensure CI is running and reported
-   - Edit codecov.yml and set proper test coverage targets
+    - Ensure CI is running and reported
+    - Edit codecov.yml and set proper test coverage targets
