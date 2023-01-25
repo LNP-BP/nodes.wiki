@@ -7,9 +7,10 @@ Releases (and, desirably, commits) must be signed with Ed255519 keys using GPG/P
 Releases must be signed with the following identities:
 
 @dr_orlovsky
-Dr Maxim Orlovsky <orlovsky@lnp-bp.org> `5AC5FB9009F050DDC1F079ABBE3C669F8B007D91`
+Dr Maxim Orlovsky
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: 5AC5 FB90 09F0 50DD C1F0  79AB BE3C 669F 8B00 7D91
 
 mDMEY9FBMxYJKwYBBAHaRw8BAQdAh81Tn9y3yMwPKSP0It/K+Oc0cIKXc9MMcldI
 +pdWEfe0J0RyIE1heGltIE9ybG92c2t5IDxvcmxvdnNreUBsbnAtYnAub3JnPoiW
